@@ -1,0 +1,8 @@
+id,name,lat,lon,description
+1,São Paulo's Central,-23.5505,-46.6333,Central station with single quote
+2,Rio de Janeiro,"-22,9068","-43,1729",Decimal comma with quotes
+3,Invalid Lat Range,95.0,-46.6333,Latitude out of range (> 90)
+4,Invalid Lon Range,-23.5505,-190.0,Longitude out of range (< -180)
+5,Non-numeric Lat,abc,-46.6333,Non-numeric latitude
+6,Missing Lat,,-46.6333,Missing latitude
+7,Porto Alegre,-30.0346,-51.2177,Another valid location
